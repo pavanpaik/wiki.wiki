@@ -10,6 +10,8 @@ Utility
 ```
 brew install caskroom/cask/spectacle
 brew install caskroom/cask/gitkraken
+brew install caskroom/cask/google-chrome
+
 ```
 
 Must have
