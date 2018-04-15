@@ -28,6 +28,8 @@ brew install caskroom/cask/clipy
 Must have
 ```
 brew install git
+brew install terraform
+brew install wget
 brew cask install java8
 brew install nvm
 nvm install node
