@@ -25,4 +25,7 @@ ssh-add -K ~/.ssh/id_rsa
 ```
 
 
+https://typhoon.psdn.io/digital-ocean/
+
+
 [ Add the SSH key to your GitHub account.](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)
