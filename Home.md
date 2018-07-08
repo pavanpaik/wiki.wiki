@@ -41,6 +41,7 @@ IDE
 brew install caskroom/cask/visual-studio-code
 brew install caskroom/cask/intellij-idea-ce
 brew install caskroom/cask/jd-gui
+brew install homebrew/cask/keep
 
 ```
 
