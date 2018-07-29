@@ -4,15 +4,15 @@ Tools
 https://brew.sh/
 ```
 
-* install zshell
-```
-sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
-```
-
-* Software Setup 
+Once brew is installed, tap into caskroom using below commands
 ```
 brew tap caskroom/cask
 brew tap caskroom/versions
+```
+
+* Install zshell
+```
+sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
 ```
 
 Utility
